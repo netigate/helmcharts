@@ -129,6 +129,7 @@ internalIngress:
   enabled: false
   host:
   contextpath: /
+  port: 80
   annotations: []
 
 ## pod port to send traffic from kubernetss service

@@ -21,7 +21,7 @@ spec:
           service:
             name: {{ .Values.name }}
             port:
-              number: 80
+              number: {{ .Values.internalIngress.port | default 80 }}
         path: {{ .Values.internalIngress.contextpath }}
         pathType: Prefix
   tls:
