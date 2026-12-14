@@ -1217,6 +1217,15 @@ entries:
     version: 0.1.5
   netigate-template-acre:
   - apiVersion: v2
+    created: "2026-12-14T11:54:28.062189265Z"
+    description: A Helm chart template for netigate
+    digest: ce4625f1721e252a8a6f800943f731c5eafa92cf4c189e96d527fdcae214165b
+    name: netigate-template-acre
+    type: application
+    urls:
+    - https://github.com/netigate/helmcharts/releases/download/netigate-template-acre-4.1.24/netigate-template-acre-4.1.24.tgz
+    version: 4.1.24
+  - apiVersion: v2
     created: "2026-12-02T08:43:59.755121581Z"
     description: A Helm chart template for netigate
     digest: 451e2bdd2629dde6820acff3a2f47b7d5fac18a1e05bec70327304236f04f1b9
@@ -1794,4 +1803,4 @@ entries:
     urls:
     - https://github.com/netigate/helmcharts/releases/download/prometheus-mssql-exporter-0.0.1/prometheus-mssql-exporter-0.0.1.tgz
     version: 0.0.1
-generated: "2026-12-02T08:43:59.755529323Z"
+generated: "2026-12-14T11:54:28.062470544Z"
