@@ -146,6 +146,7 @@ service:
 grpc:
   enabled: false
   host:
+  # The pod port for gRPC, and the port Kestrel's gRPC endpoint listens on. Above 1024 for a non-root image.
   containerPort: 443
   annotations: []
 
